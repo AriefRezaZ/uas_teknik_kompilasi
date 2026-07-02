@@ -41,7 +41,7 @@ Regex digunakan untuk mengenali berbagai jenis token, antara lain:
 |--------------|---------|
 | Keyword | switch, case, default, break |
 | Identifier | nilai, grade |
-| Number | 15, 30, 45 |
+| Number | 10, 20, 30 |
 | Operator | =, == |
 | Symbol | { } ( ) : ; |
 
